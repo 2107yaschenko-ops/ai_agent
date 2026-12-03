@@ -1,0 +1,7 @@
+name = "help-cc-bridge"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+# Секрети задаються в Cloudflare (Settings → Variables and secrets) або командою:
+#   npx wrangler secret put SLACK_BOT_TOKEN
+# Список секретів — у README.md. Значення секретів у репозиторій НЕ комітити.
